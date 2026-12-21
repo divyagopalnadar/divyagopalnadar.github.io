@@ -1,6 +1,22 @@
 import type { SVGProps } from 'react';
 
 const paths = {
+  cloud: <path d="M6 19a5 5 0 0 1-.7-9.95A7 7 0 0 1 19 10.5 4.3 4.3 0 0 1 18 19Z" />,
+  pulse: <path d="M2 12h5l3.5-9 4 18 3-9H22" />,
+  devices: <><path d="M12 17H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v2M9 17v4M5 21h7" /><rect x="15" y="10" width="7" height="11" rx="1.5" /></>,
+  books: <path d="M4 4h4v16H4zM8 6h4v14H8zM13 5l4-1 4 15-4 1z" />,
+  screen: <><rect x="2" y="3" width="20" height="14" rx="2" /><path d="M12 17v4M7 21h10" /></>,
+  keyboard: <><rect x="2" y="5" width="20" height="14" rx="2" /><path d="M6 9h.1M10 9h.1M14 9h.1M18 9h.1M6 12h.1M10 12h.1M14 12h.1M18 12h.1M8 15h8" /></>,
+  mouse: <><rect x="5" y="2" width="14" height="20" rx="7" /><path d="M12 6v4"/></>,
+  lamp: <path d="M6 21h12M12 21v-8M8 3h8l4 10H4L8 3Zm9 10v4" />,
+  mug: <path d="M3 8h14v8a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5zM17 9h2a3 3 0 0 1 0 6h-2M7 2v2m5-2v2" />,
+  down: <path d="m6 9 6 6 6-6" />,
+  expand: <path d="M9 4H4v5M15 4h5v5M4 15v5h5m6 0h5v-5" />,
+  book: <path d="M12 6C9 3 5 3 2 4v15c3-1 7-1 10 2 3-3 7-3 10-2V4c-3-1-7-1-10 2ZM12 6v15" />,
+  search: <><circle cx="10.5" cy="10.5" r="7" /><path d="m16 16 5 5" /></>,
+  chat: <><path d="M8 19H5l-3 3V8a4 4 0 0 1 4-4h12a4 4 0 0 1 4 4v7a4 4 0 0 1-4 4H8Z" /><path d="M7 11.5h.1m4.9 0h.1m4.9 0h.1" strokeWidth="2.8" /></>,
+  code: <path d="m7 7-5 5 5 5M17 7l5 5-5 5M14 4l-4 16" />,
+  chart: <path d="M3 20h18M5 16v-6m7 6V4m7 12V8" />,
   github: (
     <path
       fill="currentColor"
@@ -19,6 +35,33 @@ const paths = {
     <>
       <rect x="3" y="5" width="18" height="14" rx="2" />
       <path d="m3.5 6.5 8.5 6 8.5-6" />
+    </>
+  ),
+  pin: (
+    <>
+      <path d="M20 10c0 5.5-8 12-8 12S4 15.5 4 10a8 8 0 1 1 16 0Z" />
+      <circle cx="12" cy="10" r="2.7" />
+    </>
+  ),
+  menu: <path d="M3 7h18M3 17h18" />,
+  close: <path d="m5 5 14 14M5 19 19 5" />,
+  arrowDown: <path d="M12 3v17m-7-7 7 7 7-7" />,
+  arrowLeft: <path d="M21 12H4m7-7-7 7 7 7" />,
+  arrowRight: <path d="M3 12h17m-7-7 7 7-7 7" />,
+  arrowUp: <path d="M12 21V4m-7 7 7-7 7 7" />,
+  pause: <path d="M8.5 5v14M15.5 5v14" strokeWidth="3" />,
+  play: <path d="M6.5 4 19 12 6.5 20Z" fill="currentColor" />,
+  replay: <path d="M3 11a9 9 0 1 1 2.4 7M3 5v6h6" />,
+  plus: <path d="M4 12h16M12 4v16" />,
+  layers: <path d="m2 7 10-5 10 5-10 5L2 7Zm0 5 10 5 10-5M2 17l10 5 10-5" />,
+  spark: (
+    <path d="M10 4c.8 6.8 2.2 8.2 9 9-6.8.8-8.2 2.2-9 9-.8-6.8-2.2-8.2-9-9 6.8-.8 8.2-2.2 9-9Zm9-3v6m-3-3h6" />
+  ),
+  workflow: (
+    <>
+      <rect x="2" y="2" width="7.5" height="7.5" rx="2" />
+      <rect x="14.5" y="14.5" width="7.5" height="7.5" rx="2" />
+      <path d="M6 10v5a3 3 0 0 0 3 3h5M14 6h5v5" />
     </>
   ),
   arrowUpRight: <path d="M7 17 17 7M8 7h9v9" />,

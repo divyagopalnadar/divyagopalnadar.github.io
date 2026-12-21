@@ -9,7 +9,6 @@ export interface Profile {
   location: string;
   /** Short availability line shown above the headline. Omit to hide it. */
   availability?: string;
-  headline: string;
   summary: string;
   /** Closing pitch in the contact panel: what roles you want and how to reach you. */
   contactNote: string;
@@ -22,6 +21,7 @@ export interface Profile {
 
 export interface Metric {
   value: string;
+  suffix: string;
   label: string;
 }
 
@@ -29,9 +29,12 @@ export interface Metric {
 export interface CaseStudy {
   id: string;
   org: string;
+  icon: 'layers' | 'spark' | 'workflow' | 'cloud' | 'pulse' | 'devices';
+  context?: string;
   title: string;
   summary: string;
   outcome: string;
+  flow: { label: string; detail: string }[];
   highlights: string[];
   stack: string[];
 }
@@ -51,6 +54,7 @@ export interface Project {
 
 export interface Role {
   id: string;
+  stack: string[];
   company: string;
   title: string;
   location: string;

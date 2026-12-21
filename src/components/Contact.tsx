@@ -1,3 +1,4 @@
+import { sections } from '../content/profile';
 import type { Profile } from '../content/types';
 import { Icon } from './Icon';
 import styles from './Contact.module.css';
@@ -10,7 +11,7 @@ export function Contact({ profile }: { profile: Profile }) {
         <div className={styles.panel}>
           <div>
             <h2 id="contact-heading" className={styles.title}>
-              Let’s build something people rely on.
+              {sections.contact}<span aria-hidden="true">.</span>
             </h2>
             <p className={styles.text}>{profile.contactNote}</p>
           </div>
@@ -35,9 +36,10 @@ export function Contact({ profile }: { profile: Profile }) {
             </li>
           </ul>
         </div>
-        <p className={styles.legal}>
-          © {year} {profile.name}. Built with React and TypeScript.
-        </p>
+        <div className={styles.legal}>
+          <p>© {year} {profile.name}</p>
+          <a href="#top">Back to top <Icon name="arrowUp" size={16} /></a>
+        </div>
       </div>
     </footer>
   );

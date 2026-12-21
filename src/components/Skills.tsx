@@ -1,4 +1,5 @@
 import type { Education, SkillGroup } from '../content/types';
+import { courses } from '../content/lab';
 import { Tags } from './Tags';
 import styles from './Skills.module.css';
 
@@ -32,6 +33,16 @@ export function Skills({ groups, education, certifications }: SkillsProps) {
                 {entry.school} · {entry.date}
               </p>
               {entry.detail && <p className={styles.detail}>{entry.detail}</p>}
+              {entry.school === 'Westcliff University' && (
+                <details className={styles.courses} id="curriculum">
+                  <summary>Explore the M.S. curriculum</summary>
+                  <dl>
+                    {Object.entries(courses).map(([code, name]) => (
+                      <div key={code}><dt>{code}</dt><dd>{name}</dd></div>
+                    ))}
+                  </dl>
+                </details>
+              )}
             </li>
           ))}
         </ul>

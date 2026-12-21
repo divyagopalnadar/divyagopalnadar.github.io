@@ -7,7 +7,7 @@
 
 .groups {
   display: grid;
-  gap: 22px;
+  gap: 30px;
 }
 
 .group {
@@ -18,21 +18,22 @@
 }
 
 .label {
-  font-size: 14px;
+  font-size: 16px;
+  letter-spacing: -0.015em;
   font-weight: 600;
 }
 
 .aside {
   display: grid;
   gap: 14px;
-  padding: 28px;
+  padding: clamp(20px, 3vw, 32px);
   border: 1px solid var(--border);
-  border-radius: var(--radius);
+  border-radius: var(--radius-lg);
   background: var(--surface);
 }
 
 .asideTitle {
-  color: var(--text-subtle);
+  color: var(--accent);
   font-family: var(--font-mono);
   font-size: 12px;
   font-weight: 500;
@@ -76,3 +77,27 @@
     gap: 8px;
   }
 }
+
+.courses {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.courses summary {
+  color: var(--accent);
+  font-weight: 560;
+  cursor: pointer;
+}
+
+.courses dl { margin-top: 10px; }
+
+.courses dl div {
+  display: grid;
+  grid-template-columns: 70px 1fr;
+  gap: 8px;
+  padding: 8px 0;
+  border-top: 1px solid var(--border);
+  color: var(--text-muted);
+}
+
+.courses dt { font: 12px/1.8 var(--font-mono); }
