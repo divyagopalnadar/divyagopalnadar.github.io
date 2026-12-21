@@ -366,7 +366,7 @@ export const education: Education[] = [
     school: 'Westcliff University',
     degree: 'M.S. Computer Science, AI & ML concentration',
     location: 'San Francisco, CA',
-    date: 'Expected Dec 2026',
+    date: 'Expected Jan 2027',
     detail: 'Machine learning, NLP, analytics, information security and technology management',
   },
   {
